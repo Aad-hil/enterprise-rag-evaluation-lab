@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# RAG lab local artifacts
+.env
+.env.*
+!.env.example
+.chroma/
+data/processed/
+reports/generated/
