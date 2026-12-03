@@ -1,0 +1,725 @@
+{
+  "corpus_version": "1.0.0",
+  "documents": [
+    {
+      "document_id": "HR-LEAVE_2024",
+      "department": "hr",
+      "title": "Annual leave policy (2024)",
+      "version": "1.0",
+      "effective_date": "2024-01-01",
+      "status": "superseded",
+      "classification": "internal",
+      "superseded_by": "HR-LEAVE_2026",
+      "synthetic": true,
+      "path": "data/raw/hr/leave_2024.md",
+      "section_ids": [
+        "HR-LEAVE_2024:scope",
+        "HR-LEAVE_2024:policy",
+        "HR-LEAVE_2024:exceptions",
+        "HR-LEAVE_2024:procedure"
+      ]
+    },
+    {
+      "document_id": "HR-LEAVE_2026",
+      "department": "hr",
+      "title": "Annual leave policy (2026)",
+      "version": "2.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/hr/leave_2026.md",
+      "section_ids": [
+        "HR-LEAVE_2026:scope",
+        "HR-LEAVE_2026:policy",
+        "HR-LEAVE_2026:exceptions",
+        "HR-LEAVE_2026:procedure"
+      ]
+    },
+    {
+      "document_id": "HR-PROBATION",
+      "department": "hr",
+      "title": "Probation policy",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/hr/probation.md",
+      "section_ids": [
+        "HR-PROBATION:scope",
+        "HR-PROBATION:policy",
+        "HR-PROBATION:exceptions",
+        "HR-PROBATION:procedure"
+      ]
+    },
+    {
+      "document_id": "HR-REMOTE_WORK",
+      "department": "hr",
+      "title": "Remote work policy",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/hr/remote_work.md",
+      "section_ids": [
+        "HR-REMOTE_WORK:scope",
+        "HR-REMOTE_WORK:policy",
+        "HR-REMOTE_WORK:exceptions",
+        "HR-REMOTE_WORK:procedure"
+      ]
+    },
+    {
+      "document_id": "HR-NOTICE_PERIOD",
+      "department": "hr",
+      "title": "Resignation and notice",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/hr/notice_period.md",
+      "section_ids": [
+        "HR-NOTICE_PERIOD:scope",
+        "HR-NOTICE_PERIOD:policy",
+        "HR-NOTICE_PERIOD:exceptions",
+        "HR-NOTICE_PERIOD:procedure"
+      ]
+    },
+    {
+      "document_id": "HR-ATTENDANCE",
+      "department": "hr",
+      "title": "Attendance and working hours",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/hr/attendance.md",
+      "section_ids": [
+        "HR-ATTENDANCE:scope",
+        "HR-ATTENDANCE:policy",
+        "HR-ATTENDANCE:exceptions",
+        "HR-ATTENDANCE:procedure"
+      ]
+    },
+    {
+      "document_id": "HR-EMPLOYEE_HANDBOOK",
+      "department": "hr",
+      "title": "Employee handbook",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/hr/employee_handbook.md",
+      "section_ids": [
+        "HR-EMPLOYEE_HANDBOOK:scope",
+        "HR-EMPLOYEE_HANDBOOK:policy",
+        "HR-EMPLOYEE_HANDBOOK:exceptions",
+        "HR-EMPLOYEE_HANDBOOK:procedure"
+      ]
+    },
+    {
+      "document_id": "HR-PERFORMANCE",
+      "department": "hr",
+      "title": "Performance review",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/hr/performance.md",
+      "section_ids": [
+        "HR-PERFORMANCE:scope",
+        "HR-PERFORMANCE:policy",
+        "HR-PERFORMANCE:exceptions",
+        "HR-PERFORMANCE:procedure"
+      ]
+    },
+    {
+      "document_id": "HR-LEARNING",
+      "department": "hr",
+      "title": "Learning and development",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/hr/learning.md",
+      "section_ids": [
+        "HR-LEARNING:scope",
+        "HR-LEARNING:policy",
+        "HR-LEARNING:exceptions",
+        "HR-LEARNING:procedure"
+      ]
+    },
+    {
+      "document_id": "HR-GRIEVANCE",
+      "department": "hr",
+      "title": "Grievance procedure",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/hr/grievance.md",
+      "section_ids": [
+        "HR-GRIEVANCE:scope",
+        "HR-GRIEVANCE:policy",
+        "HR-GRIEVANCE:exceptions",
+        "HR-GRIEVANCE:procedure"
+      ]
+    },
+    {
+      "document_id": "IT-VPN",
+      "department": "it",
+      "title": "VPN setup",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/it/vpn.md",
+      "section_ids": [
+        "IT-VPN:scope",
+        "IT-VPN:policy",
+        "IT-VPN:exceptions",
+        "IT-VPN:procedure"
+      ]
+    },
+    {
+      "document_id": "IT-PASSWORD_RESET",
+      "department": "it",
+      "title": "Password reset",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/it/password_reset.md",
+      "section_ids": [
+        "IT-PASSWORD_RESET:scope",
+        "IT-PASSWORD_RESET:policy",
+        "IT-PASSWORD_RESET:exceptions",
+        "IT-PASSWORD_RESET:procedure"
+      ]
+    },
+    {
+      "document_id": "IT-LAPTOP",
+      "department": "it",
+      "title": "Laptop allocation",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/it/laptop.md",
+      "section_ids": [
+        "IT-LAPTOP:scope",
+        "IT-LAPTOP:policy",
+        "IT-LAPTOP:exceptions",
+        "IT-LAPTOP:procedure"
+      ]
+    },
+    {
+      "document_id": "IT-SOFTWARE",
+      "department": "it",
+      "title": "Software installation",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/it/software.md",
+      "section_ids": [
+        "IT-SOFTWARE:scope",
+        "IT-SOFTWARE:policy",
+        "IT-SOFTWARE:exceptions",
+        "IT-SOFTWARE:procedure"
+      ]
+    },
+    {
+      "document_id": "IT-SUPPORT",
+      "department": "it",
+      "title": "IT support and SLA",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/it/support.md",
+      "section_ids": [
+        "IT-SUPPORT:scope",
+        "IT-SUPPORT:policy",
+        "IT-SUPPORT:exceptions",
+        "IT-SUPPORT:procedure"
+      ]
+    },
+    {
+      "document_id": "IT-EMAIL",
+      "department": "it",
+      "title": "Email and collaboration",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/it/email.md",
+      "section_ids": [
+        "IT-EMAIL:scope",
+        "IT-EMAIL:policy",
+        "IT-EMAIL:exceptions",
+        "IT-EMAIL:procedure"
+      ]
+    },
+    {
+      "document_id": "IT-BACKUP",
+      "department": "it",
+      "title": "Endpoint backup",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/it/backup.md",
+      "section_ids": [
+        "IT-BACKUP:scope",
+        "IT-BACKUP:policy",
+        "IT-BACKUP:exceptions",
+        "IT-BACKUP:procedure"
+      ]
+    },
+    {
+      "document_id": "IT-NETWORK",
+      "department": "it",
+      "title": "Office network access",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/it/network.md",
+      "section_ids": [
+        "IT-NETWORK:scope",
+        "IT-NETWORK:policy",
+        "IT-NETWORK:exceptions",
+        "IT-NETWORK:procedure"
+      ]
+    },
+    {
+      "document_id": "SECURITY-CLASSIFICATION",
+      "department": "security",
+      "title": "Data classification",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/security/classification.md",
+      "section_ids": [
+        "SECURITY-CLASSIFICATION:scope",
+        "SECURITY-CLASSIFICATION:policy",
+        "SECURITY-CLASSIFICATION:exceptions",
+        "SECURITY-CLASSIFICATION:procedure"
+      ]
+    },
+    {
+      "document_id": "SECURITY-AUTHENTICATION",
+      "department": "security",
+      "title": "Authentication policy",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/security/authentication.md",
+      "section_ids": [
+        "SECURITY-AUTHENTICATION:scope",
+        "SECURITY-AUTHENTICATION:policy",
+        "SECURITY-AUTHENTICATION:exceptions",
+        "SECURITY-AUTHENTICATION:procedure"
+      ]
+    },
+    {
+      "document_id": "SECURITY-INCIDENT",
+      "department": "security",
+      "title": "Security incident reporting",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/security/incident.md",
+      "section_ids": [
+        "SECURITY-INCIDENT:scope",
+        "SECURITY-INCIDENT:policy",
+        "SECURITY-INCIDENT:exceptions",
+        "SECURITY-INCIDENT:procedure"
+      ]
+    },
+    {
+      "document_id": "SECURITY-ACCESS",
+      "department": "security",
+      "title": "Access management",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/security/access.md",
+      "section_ids": [
+        "SECURITY-ACCESS:scope",
+        "SECURITY-ACCESS:policy",
+        "SECURITY-ACCESS:exceptions",
+        "SECURITY-ACCESS:procedure"
+      ]
+    },
+    {
+      "document_id": "SECURITY-SHARING",
+      "department": "security",
+      "title": "External data sharing",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/security/sharing.md",
+      "section_ids": [
+        "SECURITY-SHARING:scope",
+        "SECURITY-SHARING:policy",
+        "SECURITY-SHARING:exceptions",
+        "SECURITY-SHARING:procedure"
+      ]
+    },
+    {
+      "document_id": "SECURITY-DEVICE",
+      "department": "security",
+      "title": "Device security",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/security/device.md",
+      "section_ids": [
+        "SECURITY-DEVICE:scope",
+        "SECURITY-DEVICE:policy",
+        "SECURITY-DEVICE:exceptions",
+        "SECURITY-DEVICE:procedure"
+      ]
+    },
+    {
+      "document_id": "SECURITY-COMPENSATION_ACCESS",
+      "department": "security",
+      "title": "Restricted compensation access",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "restricted",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/security/compensation_access.md",
+      "section_ids": [
+        "SECURITY-COMPENSATION_ACCESS:scope",
+        "SECURITY-COMPENSATION_ACCESS:policy",
+        "SECURITY-COMPENSATION_ACCESS:exceptions",
+        "SECURITY-COMPENSATION_ACCESS:procedure"
+      ]
+    },
+    {
+      "document_id": "FINANCE-TRAVEL",
+      "department": "finance",
+      "title": "Business travel policy",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/finance/travel.md",
+      "section_ids": [
+        "FINANCE-TRAVEL:scope",
+        "FINANCE-TRAVEL:policy",
+        "FINANCE-TRAVEL:exceptions",
+        "FINANCE-TRAVEL:procedure"
+      ]
+    },
+    {
+      "document_id": "FINANCE-EXPENSES",
+      "department": "finance",
+      "title": "Expense reimbursement",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/finance/expenses.md",
+      "section_ids": [
+        "FINANCE-EXPENSES:scope",
+        "FINANCE-EXPENSES:policy",
+        "FINANCE-EXPENSES:exceptions",
+        "FINANCE-EXPENSES:procedure"
+      ]
+    },
+    {
+      "document_id": "FINANCE-TRAVEL_LIMITS",
+      "department": "finance",
+      "title": "Travel reimbursement limits",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/finance/travel_limits.md",
+      "section_ids": [
+        "FINANCE-TRAVEL_LIMITS:scope",
+        "FINANCE-TRAVEL_LIMITS:policy",
+        "FINANCE-TRAVEL_LIMITS:exceptions",
+        "FINANCE-TRAVEL_LIMITS:procedure"
+      ]
+    },
+    {
+      "document_id": "FINANCE-PAYROLL",
+      "department": "finance",
+      "title": "Payroll schedule",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/finance/payroll.md",
+      "section_ids": [
+        "FINANCE-PAYROLL:scope",
+        "FINANCE-PAYROLL:policy",
+        "FINANCE-PAYROLL:exceptions",
+        "FINANCE-PAYROLL:procedure"
+      ]
+    },
+    {
+      "document_id": "FINANCE-PROCUREMENT",
+      "department": "finance",
+      "title": "Procurement policy",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/finance/procurement.md",
+      "section_ids": [
+        "FINANCE-PROCUREMENT:scope",
+        "FINANCE-PROCUREMENT:policy",
+        "FINANCE-PROCUREMENT:exceptions",
+        "FINANCE-PROCUREMENT:procedure"
+      ]
+    },
+    {
+      "document_id": "FINANCE-INTERNET",
+      "department": "finance",
+      "title": "Remote internet allowance",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/finance/internet.md",
+      "section_ids": [
+        "FINANCE-INTERNET:scope",
+        "FINANCE-INTERNET:policy",
+        "FINANCE-INTERNET:exceptions",
+        "FINANCE-INTERNET:procedure"
+      ]
+    },
+    {
+      "document_id": "BENEFITS-HEALTH",
+      "department": "benefits",
+      "title": "Health insurance",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/benefits/health.md",
+      "section_ids": [
+        "BENEFITS-HEALTH:scope",
+        "BENEFITS-HEALTH:policy",
+        "BENEFITS-HEALTH:exceptions",
+        "BENEFITS-HEALTH:procedure"
+      ]
+    },
+    {
+      "document_id": "BENEFITS-PARENTAL",
+      "department": "benefits",
+      "title": "Parental leave",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/benefits/parental.md",
+      "section_ids": [
+        "BENEFITS-PARENTAL:scope",
+        "BENEFITS-PARENTAL:policy",
+        "BENEFITS-PARENTAL:exceptions",
+        "BENEFITS-PARENTAL:procedure"
+      ]
+    },
+    {
+      "document_id": "BENEFITS-WELLNESS",
+      "department": "benefits",
+      "title": "Wellness program",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/benefits/wellness.md",
+      "section_ids": [
+        "BENEFITS-WELLNESS:scope",
+        "BENEFITS-WELLNESS:policy",
+        "BENEFITS-WELLNESS:exceptions",
+        "BENEFITS-WELLNESS:procedure"
+      ]
+    },
+    {
+      "document_id": "BENEFITS-RETIREMENT",
+      "department": "benefits",
+      "title": "Retirement benefits",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/benefits/retirement.md",
+      "section_ids": [
+        "BENEFITS-RETIREMENT:scope",
+        "BENEFITS-RETIREMENT:policy",
+        "BENEFITS-RETIREMENT:exceptions",
+        "BENEFITS-RETIREMENT:procedure"
+      ]
+    },
+    {
+      "document_id": "BENEFITS-HOLIDAYS",
+      "department": "benefits",
+      "title": "Holiday calendar",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/benefits/holidays.md",
+      "section_ids": [
+        "BENEFITS-HOLIDAYS:scope",
+        "BENEFITS-HOLIDAYS:policy",
+        "BENEFITS-HOLIDAYS:exceptions",
+        "BENEFITS-HOLIDAYS:procedure"
+      ]
+    },
+    {
+      "document_id": "OPERATIONS-ONBOARDING",
+      "department": "operations",
+      "title": "Employee onboarding",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/operations/onboarding.md",
+      "section_ids": [
+        "OPERATIONS-ONBOARDING:scope",
+        "OPERATIONS-ONBOARDING:policy",
+        "OPERATIONS-ONBOARDING:exceptions",
+        "OPERATIONS-ONBOARDING:procedure"
+      ]
+    },
+    {
+      "document_id": "OPERATIONS-OFFBOARDING",
+      "department": "operations",
+      "title": "Employee offboarding",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/operations/offboarding.md",
+      "section_ids": [
+        "OPERATIONS-OFFBOARDING:scope",
+        "OPERATIONS-OFFBOARDING:policy",
+        "OPERATIONS-OFFBOARDING:exceptions",
+        "OPERATIONS-OFFBOARDING:procedure"
+      ]
+    },
+    {
+      "document_id": "OPERATIONS-ESCALATION",
+      "department": "operations",
+      "title": "Operational escalation",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/operations/escalation.md",
+      "section_ids": [
+        "OPERATIONS-ESCALATION:scope",
+        "OPERATIONS-ESCALATION:policy",
+        "OPERATIONS-ESCALATION:exceptions",
+        "OPERATIONS-ESCALATION:procedure"
+      ]
+    },
+    {
+      "document_id": "OPERATIONS-CONTINUITY",
+      "department": "operations",
+      "title": "Business continuity",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "classification": "internal",
+      "superseded_by": null,
+      "synthetic": true,
+      "path": "data/raw/operations/continuity.md",
+      "section_ids": [
+        "OPERATIONS-CONTINUITY:scope",
+        "OPERATIONS-CONTINUITY:policy",
+        "OPERATIONS-CONTINUITY:exceptions",
+        "OPERATIONS-CONTINUITY:procedure"
+      ]
+    }
+  ]
+}

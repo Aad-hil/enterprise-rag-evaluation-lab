@@ -1,3 +1,3 @@
-# Source corpus
-
-Store fictional policy documents by department here. Each document needs a stable document ID, version, effective date, status and stable section IDs. Do not include real employee data.
+# Synthetic knowledge base v1.0.0
+40 fictional Markdown policies: HR 10, IT 8, security 7, finance 6, benefits 5, operations 4. See ../corpus_manifest.json for exact paths and metadata. Each document has JSON metadata between --- delimiter lines, followed by Markdown with four stable section headings: scope, policy, exceptions, procedure. IDs are stable within this corpus version. Metadata fields: document_id, department, title, version, effective_date (ISO date), status, classification, superseded_by (nullable), synthetic.
+Current policies are effective 2026-01-01; the 2024 leave policy is deliberately superseded by the 2026 policy. Retain it for historical and conflict evaluation. Do not index README or manifest as policy text. Filter classification before retrieval. The documents are concise synthetic fixtures, not legal or actual employer guidance.
